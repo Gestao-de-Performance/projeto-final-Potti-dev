@@ -1,0 +1,422 @@
+/* RESPONSIVIDADE 
+FULL HD - 1920X1080
+TABLET - 768X1024
+MOBILE - 360X780 */
+
+/* MOBILE - 360X780 */
+
+@media (max-width: 780px){
+/* CABEÇALHO */
+header{
+    background-image: none;
+    background-color: var(--corCiano);
+}
+
+    .menu-desktop{
+        display: none;
+        }
+
+/* HERO */
+section.hero{
+    background-image: linear-gradient(to top, var(--corPreta) 90%, var(--corCiano)10%);
+   
+        }
+
+.hero > .interface{
+    text-align: center;
+    gap: 100px;
+    flex-direction: column-reverse;
+}
+
+.hero .img-hero{
+    line-height: 0;
+    }
+
+.hero .img-hero img {
+    max-width: 320px;
+}
+
+.hero .txt-hero h1{
+    font-size: 2rem;
+   
+
+    }
+
+.hero .txt-hero h1 span{
+
+    font-size: 2rem;
+
+}
+       
+.hero .txt-hero p{
+    font-size: 1rem;
+}
+
+
+
+.hero .txt-hero button{
+    width: 200px;
+    height: 48px;
+}
+
+/* SOBRE MIM */
+ .sobre-mim > .interface {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .sobre-mim .txt-sobre p {
+        font-size: 1rem;
+    }
+
+    .sobre-mim .img-sobre img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .sobre-mim .btn-redes {
+        text-align: center;
+    }
+
+    /* HABILIDADES */ 
+
+       .skills article {
+        grid-template: auto / 1fr;
+    }
+
+    .box-skills .icon-skills {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .box-skills .icon-skills img {
+        max-width: 60px;
+    }
+
+    .box-skills .icon-skills h2 {
+        font-size: 1.5rem;
+    }
+
+    .box-skills p {
+        font-size: 0.9rem;
+    }
+
+    /* PORTFOLIO */ 
+
+       .portfolio .portfolio-container {
+        grid-template: auto / 1fr;
+    }
+
+    .portfolio-container .portfolio-box {
+        height: 300px;
+    }
+
+    /* CONTATO */
+    .contato > .interface {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .contato .txt-contato p {
+        font-size: 1rem;
+        justify-content: center;
+    }
+
+    .contato form {
+        width: 100%;
+    }
+
+    .contato form .tel-proj {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* RODAPE */ 
+
+       footer > .interface {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    footer .logo-footer img {
+        max-width: 120px;
+    }
+
+    footer .btn-redes {
+        text-align: center;
+    }
+
+}
+
+/* TABLET (768px - 1024px) */
+@media screen and (min-width: 781px) and (max-width: 1024px) {
+    .interface {
+        padding: 0 3%;
+    }
+
+    h1.titulo-section {
+        font-size: 3.5rem;
+    }
+
+    h1.titulo-section span {
+        font-size: 3.5rem;
+    }
+
+    /* CABEÇALHO */
+    header nav.menu-desktop ul {
+        gap: 30px;
+    }
+
+    header nav.menu-desktop a {
+        font-size: 1rem;
+    }
+
+    header nav.menu-desktop button {
+        width: 120px;
+        height: 40px;
+    }
+
+    /* HERO */
+    .hero > .interface {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .hero .img-hero img {
+        width: 300px;
+    }
+
+    .hero .txt-hero h1 {
+        font-size: 2.5rem;
+        text-align: center;
+    }
+
+    .hero .txt-hero h1 span {
+        font-size: 3rem;
+        border-right: 12px solid #2dc2f1;
+        width: auto;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .hero .txt-hero p {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .hero .txt-hero button {
+        width: 180px;
+        height: 40px;
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* SOBRE MIM */
+    .sobre-mim > .interface {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .sobre-mim .txt-sobre p {
+        font-size: 1.1rem;
+    }
+
+    .sobre-mim .img-sobre img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    /* HABILIDADES */
+    .skills article {
+        grid-template: 1fr 1fr / 1fr;
+    }
+
+    /* PORTFOLIO */
+    .portfolio .portfolio-container {
+        grid-template: 1fr / 1fr 1fr;
+    }
+
+    .portfolio-container .portfolio-box {
+        height: 350px;
+    }
+
+    /* CONTATO */
+    .contato > .interface {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .contato .txt-contato p {
+        font-size: 1.1rem;
+        justify-content: center;
+    }
+
+    .contato form {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    /* RODAPÉ */
+    footer > .interface {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+}
+
+/* FULL HD (1920px+) */
+@media screen and (min-width: 1920px) {
+    .interface {
+        max-width: 1600px;
+        padding: 0 4%;
+    }
+
+    h1.titulo-section {
+        font-size: 5rem;
+    }
+
+    h1.titulo-section span {
+        font-size: 5rem;
+    }
+
+    /* CABEÇALHO */
+    header .logotipo-cabecalho img {
+        max-width: 250px;
+    }
+
+    header nav.menu-desktop ul {
+        gap: 70px;
+    }
+
+    header nav.menu-desktop a {
+        font-size: 1.2rem;
+    }
+
+    header nav.menu-desktop button {
+        width: 160px;
+        height: 55px;
+    }
+
+    /* HERO */
+    section.hero {
+        padding-top: 160px;
+        padding-bottom: 100px;
+    }
+
+    .hero > .interface {
+        gap: 150px;
+    }
+
+    .hero .img-hero img {
+        width: 500px;
+    }
+
+    .hero .txt-hero h1 {
+        font-size: 4rem;
+    }
+
+    .hero .txt-hero h1 span {
+        font-size: 5rem;
+        border-right: 20px solid #2dc2f1;
+        width: 18ch;
+    }
+
+    .hero .txt-hero p {
+        font-size: 1.4rem;
+        line-height: 1.8;
+    }
+
+    .hero .txt-hero button {
+        width: 220px;
+        height: 55px;
+    }
+
+    /* SOBRE MIM */
+    .sobre-mim > .interface {
+        gap: 120px;
+    }
+
+    .sobre-mim .txt-sobre p {
+        font-size: 1.3rem;
+        line-height: 1.8;
+    }
+
+    .sobre-mim .btn-redes button, footer .btn-redes button {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+
+    /* HABILIDADES */
+    .skills article {
+        gap: 20px;
+    }
+
+    .box-skills {
+        padding: 30px;
+    }
+
+    .box-skills .icon-skills img {
+        max-width: 90px;
+    }
+
+    .icon-skills h2 {
+        font-size: 1.8rem;
+    }
+
+    .box-skills p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+
+    .skills .btn-contato button {
+        width: 220px;
+        height: 55px;
+    }
+
+    /* PORTFOLIO */
+    .portfolio .portfolio-container {
+        gap: 30px;
+    }
+
+    .portfolio-container .portfolio-box {
+        height: 450px;
+    }
+
+    .portfolio-container .portfolio-box .infor-portfolio {
+        font-size: 20px;
+    }
+
+    /* CONTATO */
+    .contato .txt-contato p {
+        font-size: 1.3rem;
+    }
+
+    .contato .txt-contato p i {
+        font-size: 2.2rem;
+    }
+
+    .contato form input, .contato form textarea {
+        padding: 18px 12px;
+        font-size: 1.2rem;
+    }
+
+    .contato form textarea {
+        height: 180px;
+    }
+
+    .contato form .btn-enviar input {
+        font-size: 1.3rem;
+    }
+
+    /* RODAPÉ */
+    footer .logo-footer img {
+        max-width: 180px;
+    }
+
+    footer .logo-footer p {
+        font-size: 1.1rem;
+    }
+}
